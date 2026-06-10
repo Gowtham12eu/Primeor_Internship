@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Primeor Solutions – Web Dev Internship</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+
+    <nav>
+        <div class="nav-brand">Primeor<span>.</span></div>
+        <button class="hamburger" id="menuBtn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="hero" id="home">
+        <h1>Web Development<br /><span>Internship Program</span></h1>
+        <p>Gain real-world experience, build your portfolio, and grow as a frontend developer with Primeor Solutions.
+        </p>
+        <a href="#contact" class="btn">Apply Now</a>
+    </section>
+
+
+    <section class="section" id="about">
+        <div class="section-label">About the Program</div>
+        <h2>Learn. Build. Grow.</h2>
+        <p>A hands-on internship designed to sharpen your frontend skills through real projects and guided mentorship.
+        </p>
+
+        <div class="about-grid">
+            <div class="img-placeholder">
+                <img src="./1.jpg" width="400" height="220">
+            </div>
+
+            <div class="about-text">
+                <h3>Why Join Primeor Solutions?</h3>
+                <p>We bridge the gap between classroom learning and industry practice. Interns work on live projects,
+                    receive feedback from professionals, and graduate with a strong portfolio.</p>
+                <p>Tasks are structured in three progressive levels — from foundational HTML/CSS to advanced responsive
+                    design and JavaScript.</p>
+                <div class="tag-list">
+                    <span class="tag">HTML & CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Bootstrap</span>
+                    <span class="tag">Responsive Design</span>
+                    <span class="tag">GitHub</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+
+    <section class="section" id="contact">
+        <div class="section-label">Get in Touch</div>
+        <h2>Apply for the Internship</h2>
+        <p>Fill out the form below and we'll get back to you with next steps.</p>
+
+        <div class="form-card">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" placeholder="e.g. Ravi" />
+                </div>
+                <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" placeholder="e.g. Kumar" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+
+            <div class="form-group">
+                <label for="level">Preferred Level</label>
+                <select id="level">
+                    <option value="">Select a level</option>
+                    <option>Level 1 – HTML/CSS & JavaScript</option>
+                    <option>Level 2 – Frameworks & Responsive Design</option>
+                    <option>Level 3 – Advanced Projects</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Why do you want to join?</label>
+                <textarea id="message" placeholder="Tell us about yourself and your goals..."></textarea>
+            </div>
+
+            <button class="btn submit-btn" onclick="handleSubmit()">Submit Application</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 <span>Primeor Solutions</span> · Where Data Drives Strategy and Growth</p>
+        <p style="margin-top:0.4rem;">www.primeorsolutions.in · info@primeorsolutions.in</p>
+    </footer>
+
+    <script>
+
+        document.getElementById('menuBtn').addEventListener('click', () => {
+            document.getElementById('navLinks').classList.toggle('open');
+        });
+
+
+        function handleSubmit() {
+            const fname = document.getElementById('fname').value.trim();
+            const email = document.getElementById('email').value.trim();
+            if (!fname || !email) {
+                alert('Please fill in at least your name and email.');
+                return;
+            }
+            alert(`Thanks, ${fname}! Your application has been submitted. We'll reach out to ${email} soon.`);
+        }
+    </script>
+
+</body>
+
+</html>

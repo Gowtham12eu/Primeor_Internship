@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Level 3 - Task 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Primeor<span>.</span></div>
+  </nav>
+
+  <section id="slideshow">
+    <p class="label">Auto Slideshow</p>
+    <h2>Featured Images</h2>
+
+    <div class="slideshow-box">
+
+      <div class="slide active" style="background-image: url('./1.jpg');">
+        <div class="slide-overlay"><p>Web Design</p></div>
+      </div>
+
+      <div class="slide" style="background-image: url('./development.jpg');">
+        <div class="slide-overlay"><p>Development</p></div>
+      </div>
+
+      <div class="slide" style="background-image: url('./data.jpg');">
+        <div class="slide-overlay"><p>Data Analytics</p></div>
+      </div>
+
+      <div class="slide" style="background-image: url('./design.avif');">
+        <div class="slide-overlay"><p>Responsive Design</p></div>
+      </div>
+
+      <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+      <div class="dots">
+        <span class="dot active" onclick="goToSlide(0)"></span>
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+        <span class="dot" onclick="goToSlide(3)"></span>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="gallery">
+    <p class="label">Click to Enlarge</p>
+    <h2>Image Gallery</h2>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-card" onclick="openLightbox('./1.jpg', 'Web Design')">
+        <img src="./1.jpg" alt="Web Design"/>
+        <div class="overlay"><p>View</p></div>
+        <p class="card-text"> Web Design</p>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox('./development.jpg', 'Development')">
+        <img src="./development.jpg" alt="Development"/>
+        <div class="overlay"><p>View</p></div>
+        <p class="card-text">Development</p>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox('./data.jpg', 'Data Analytics')">
+        <img src="./data.jpg" alt="Data Analytics"/>
+        <div class="overlay"><p>View</p></div>
+        <p class="card-text">Data Analytics</p>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox('./design.avif', 'Responsive Design')">
+        <img src="./design.avif" alt="Responsive Design"/>
+        <div class="overlay"><p>View</p></div>
+        <p class="card-text">Responsive Design</p>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox('./github.png', 'GitHub & Hosting')">
+        <img src="./github.png" alt="GitHub"/>
+        <div class="overlay"><p>View</p></div>
+        <p class="card-text">GitHub</p>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox('./internship.jpg', 'Mentorship')">
+        <img src="./internship.jpg" alt="Mentorship"/>
+        <div class="overlay"><p>View</p></div>
+        <p class="card-text">Mentorship</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-content">
+      <span class="close">✕</span>
+      <img id="lightboxImg" src="" alt=""/>
+      <p class="lightbox-title" id="lightboxTitle"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 <span>Primeor Solutions</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
